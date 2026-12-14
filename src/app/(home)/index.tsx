@@ -138,7 +138,7 @@ function ChatScreen() {
 
     try {
       let accumulated = '';
-      const streamResult = chat.ask(userInput);
+      const streamResult = await chat.ask(userInput);
 
       for await (const token of streamResult) {
         accumulated += token;
